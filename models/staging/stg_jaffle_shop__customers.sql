@@ -3,4 +3,4 @@ select
     first_name,
     last_name
 
-from `oceanic-catcher-461408-u1.jaffle_shop.customers`
+from {{ source('jaffle_shop', 'customers') }}

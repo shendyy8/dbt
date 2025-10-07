@@ -1,0 +1,12 @@
+sources:
+  - name: jaffle_shop
+    database: oceanic-catcher-461408-u1
+    schema: jaffle_shop
+    tables:
+      - name: orders
+      - name: customers
+  - name: stripe
+    database: oceanic-catcher-461408-u1
+    schema: stripe
+    tables:
+      - name: payment
